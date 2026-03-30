@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 游戏 - 中级模式</title>
+    <link rel="stylesheet" href="game-style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="mode-indicator">
+                <span class="mode-badge medium">中级模式</span>
+                <span class="grid-size">5×5</span>
+            </div>
+            <h1>2048</h1>
+            <div class="score-container">
+                <div class="score-box">
+                    <div class="score-label">分数</div>
+                    <div class="score" id="score">0</div>
+                </div>
+                <div class="score-box">
+                    <div class="score-label">最高分</div>
+                    <div class="score" id="best-score">0</div>
+                </div>
+            </div>
+            <div class="nav-buttons">
+                <button class="home-button" onclick="location.href='home.html'">返回首页</button>
+            </div>
+        </header>
+        
+        <main>
+            <div class="game-container">
+                <div class="game-message" id="game-message">
+                    <p></p>
+                    <div class="lower">
+                        <button class="retry-button">重新开始</button>
+                    </div>
+                </div>
+                
+                <div class="grid-container" id="grid-container">
+                </div>
+                
+                <div class="tile-container" id="tile-container">
+                </div>
+            </div>
+            
+            <div class="game-explanation">
+                <p><strong>游戏规则：</strong> 使用方向键移动方块。相同数字的方块碰撞时会合并成一个！</p>
+                <button class="restart-button" id="restart-button">新游戏</button>
+            </div>
+        </main>
+    </div>
+    
+    <script src="game-script.js"></script>
+    <script>
+        // 初始化中级模式游戏
+        document.addEventListener('DOMContentLoaded', () => {
+            new Game2048(5);
+        });
+    </script>
+</body>
+</html>

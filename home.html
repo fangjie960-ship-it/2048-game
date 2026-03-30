@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 游戏 - 选择难度</title>
+    <link rel="stylesheet" href="home-style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>2048 游戏</h1>
+            <p class="subtitle">选择难度开始游戏</p>
+        </header>
+        
+        <main>
+            <div class="difficulty-container">
+                <div class="difficulty-card" data-level="easy">
+                    <div class="card-header">
+                        <h2>初级模式</h2>
+                        <div class="grid-size">4×4</div>
+                    </div>
+                    <div class="card-content">
+                        <p>适合新手玩家</p>
+                        <ul>
+                            <li>4×4 游戏格子</li>
+                            <li>经典2048体验</li>
+                            <li>容易上手</li>
+                        </ul>
+                    </div>
+                    <button class="play-button" onclick="location.href='easy.html'">
+                        开始游戏
+                    </button>
+                </div>
+                
+                <div class="difficulty-card" data-level="medium">
+                    <div class="card-header">
+                        <h2>中级模式</h2>
+                        <div class="grid-size">5×5</div>
+                    </div>
+                    <div class="card-content">
+                        <p>适合进阶玩家</p>
+                        <ul>
+                            <li>5×5 游戏格子</li>
+                            <li>更多策略选择</li>
+                            <li>中等挑战</li>
+                        </ul>
+                    </div>
+                    <button class="play-button" onclick="location.href='medium.html'">
+                        开始游戏
+                    </button>
+                </div>
+                
+                <div class="difficulty-card" data-level="hard">
+                    <div class="card-header">
+                        <h2>高级模式</h2>
+                        <div class="grid-size">6×6</div>
+                    </div>
+                    <div class="card-content">
+                        <p>适合高手玩家</p>
+                        <ul>
+                            <li>6×6 游戏格子</li>
+                            <li>复杂策略规划</li>
+                            <li>高难度挑战</li>
+                        </ul>
+                    </div>
+                    <button class="play-button" onclick="location.href='hard.html'">
+                        开始游戏
+                    </button>
+                </div>
+            </div>
+            
+            <div class="game-info">
+                <h3>游戏规则</h3>
+                <div class="rules">
+                    <p>使用方向键移动方块，相同数字的方块碰撞时会合并成一个！目标是创建2048方块。</p>
+                    <div class="controls">
+                        <span class="key">↑</span>
+                        <span class="key">↓</span>
+                        <span class="key">←</span>
+                        <span class="key">→</span>
+                        <span>或触摸滑动</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
